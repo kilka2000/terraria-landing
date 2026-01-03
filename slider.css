@@ -1,0 +1,84 @@
+.carousel-container {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    margin-top: 155px;
+}
+
+.carousel {
+    display: flex;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+.carousel img {
+    width: 200px;
+    margin-right: 30px;
+    cursor: pointer;
+}
+
+.carousel-container button {
+    position: absolute;
+    top: 70%;
+    transform: translateY(-50%);
+    z-index: 1;
+    border: none; /* Убираем рамку */
+    background: none; /* Убираем фон */
+}
+.carousel-container button img {
+    height: 22px;
+    width: 22px;
+}
+
+#prevBtn {
+    left: -50px;
+
+}
+
+#nextBtn {
+    right: -57px;
+}
+/* Модальное окно стили (скрыто по умолчанию) */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    padding-top: 100px;
+    top: 30%;
+    left: 40%;
+    width: 300px;
+    height: 400px;
+    overflow: auto;
+}
+.modcont {
+    width: 240px;
+    height: 275px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 40px;
+}
+.modal-content {
+    display: block;
+    margin: 0 auto;
+    max-width: 800px;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: #bbb;
+    text-decoration: none;
+    cursor: pointer;
+}

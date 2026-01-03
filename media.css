@@ -1,0 +1,96 @@
+/* Стили для экранов шириной от 981px до 1280px */
+@media (max-width: 1280px) {
+    header{
+        min-height: 120px;
+    }
+    .hed{
+        max-width: 1162px;
+        height: 100%;
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+    .logo {
+        max-width: 200px;
+        max-height: 75px;
+    }
+    ul li a {
+        font-size: 18px;
+    }
+    .meny li{
+        max-width: 164px;
+    }
+    .connection{
+        width: 100px;
+    }
+    .connection img{
+        width: 38px;
+        height: 38px;
+    }
+    h3{
+        font-size: 40px;
+    }
+    .ban h6{
+        font-size: 22px;
+    }
+    .banner {
+        max-width: 1162px;
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+    .banner img {
+        max-width: 626px;
+        height: 292px;
+    }
+    .ban{
+        min-width: 418;
+        height: 345px;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+    }
+    .button {
+        width: 314px;
+        height: 77px;
+    }
+    .aboutUs{
+        max-width: 1162px;
+        height: 842px;
+    }
+    .aboutUs img{
+        width: 296px;
+        height: 347px;
+        margin: 26px 38x 0 38px;
+    }
+    .cards{
+        max-width: 373px;
+        height: 491px;
+    }
+
+}
+
+/* Стили для экранов шириной до 768px */
+@media screen and (max-width: 768px) {
+    meny {
+        flex-direction: column; /* Размещаем пункты меню вертикально */
+        margin-top: 20px; /* Добавляем отступ сверху */
+        padding: 0; /* Сбрасываем внешние отступы */
+    }
+    .meny li {
+        width: 100%; /* Ширина пунктов меню занимает всю ширину */
+        text-align: center; /* Выравнивание текста по центру */
+        margin-bottom: 10px; /* Добавляем отступ между пунктами меню */
+    }
+    .meny a {
+        padding: 10px 0; /* Уменьшаем внутренние отступы внутри пунктов меню */
+    }
+    .meny ul {
+        position: static; /* Убираем абсолютное позиционирование */
+        display: none; /* Скрываем подменю */
+    }
+    .meny li:hover > ul {
+        display: block; /* При наведении показываем подменю */
+    }
+}
+@media (max-width: 360px){
+
+}

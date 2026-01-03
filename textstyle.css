@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap');
+
+ul li a{
+    text-decoration: none;
+    color: rgb(19, 5, 0);
+    font-size: 22px;
+    font-family: Commissioner;
+    font-weight: 400;
+}
+h3{
+    font-size: 47px;
+    color: rgb(19, 5, 0);
+    font-family: Unbounded;
+    font-weight: 400;
+}
+.ban p{
+    font-size: 22px;
+    color: rgb(19, 5, 0);
+    font-family: Commissioner;
+    font-weight: 500;
+}
+.ban h6{
+    font-size: 22px;
+    font-weight: normal;
+    color: rgb(19, 5, 0);
+    font-family: Commissioner;
+    font-weight: 500;
+}
+.modall {
+    font-size: 22px;
+    font-family: Commissioner;
+    color: rgb(19, 5, 0);
+    font-weight: 500;
+}
+.button a{
+    text-decoration: none;
+    font-size: 22px;
+    color: rgb(19, 5, 0);
+    font-family: Commissioner;
+    font-weight: 500;
+    position: relative;
+    pointer-events: none;
+}
+.buttonn a{
+    text-decoration: none;
+    font-size: 22px;
+    color: rgb(19, 5, 0);
+    font-family: Commissioner;
+    font-weight: 500;
+    position: relative;
+    pointer-events: none;
+}
+.aboutUs p{
+    margin: 0 0 101px 58px;
+    font-size: 22px;
+    color: rgb(19, 5, 0);
+    font-family: Commissioner;
+    font-weight: 500;
+}
+h2{
+    font-size: 47px;
+    text-align: center;
+    margin-bottom: 87px;
+    color: rgb(19, 5, 0);
+    font-family: Unbounded;
+    font-weight: 400;
+}
+.advantages p{
+    font-size: 22px;
+    margin-left: 32px;
+    color: rgb(19, 5, 0);
+    font-family: Commissioner;
+    font-weight: 500;
+}
+.reviews p {
+    font-size: 22px;
+    color: rgb(19, 5, 0);
+    font-family: Commissioner;
+    font-weight: 500;
+}
+.reviews a {
+    text-decoration: none;
+    font-size: 22px;
+    color: rgb(19, 5, 0);
+    font-family: Commissioner;
+    font-weight: 500;
+}
+.obr a{
+    text-decoration: none;
+    font-size: 22px;
+    color: rgb(19, 5, 0);
+    font-family: Commissioner;
+    font-weight: 500;
+}
+.modcont h4{
+    font-size: 22px;
+    color: rgb(19, 5, 0);
+    font-family: Commissioner;
+    font-weight: 500;
+}
+.feedback {
+    font-size: 22px;
+    color: rgb(19, 5, 0);
+    font-family: Commissioner;
+    font-weight: 500;
+}
+::placeholder {
+    color: rgb(19, 5, 0);
+    opacity: 0.5;
+}
+.footer p{
+    font-size: 22px;
+    color: rgb(19, 5, 0);
+    font-family: Commissioner;
+    font-weight: 500;
+}
+.countdown {
+    font-size: 24px;
+    color: rgb(19, 5, 0);
+    font-family: Commissioner;
+    font-weight: 500;
+}

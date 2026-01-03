@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="media.css">
+    <link rel="stylesheet" href="textstyle.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="slider.css">
+    <link rel="stylesheet" href="anim.css">
+    <title>Terraria</title>
+</head>
+<body>
+    <header>
+        <div class="hed">
+            <a href="#"><img class="logo" src="image/icon/logo.svg" alt=""></a>
+                <ul class="meny">
+                    <li><a href="#banban">ГЛАВНАЯ</a></li>
+                    <li><a href="#aboabo">О ПРОДУКТЕ</a>
+                        <ul>
+                            <li><a href="#prepre">НИПы Terraria</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#vanvan">ПРЕИМУЩЕСТВА</a></li>
+                    <li><a href="#revrev">ОТЗЫВЫ</a></li>
+                    <li id="fifa"><a href="#fedfed">ОБРАТНАЯ СВЯЗЬ</a></li>
+                </ul>
+            <div class="connection">
+                <a href="tel:89129356468"><img src="image/icon/zwonok.svg" alt=""></a>
+                <button id="userButton"><img src="image/icon/user.svg" alt=""></button>
+            </div>
+        </div>
+    </header>
+            <div class="overlay" id="overlay">
+                <div class="modall">
+                    <button id="closeModal"><img src="image/icon/krest.png" alt=""></button>
+                    <p>ЗАРЕГЕСТРИРОВАТЬСЯ/ВОЙТИ</p>
+                        <form id="loginForm">
+                            <label for="login">Логин</label><br>
+                            <input type="text" id="login" name="login" maxlength="12" placeholder="Введите ваш логин" required><br>
+                            <label for="password">Пароль</label><br>
+                            <input type="password" id="password" name="password" maxlength="12" placeholder="Введите ваш пароль" required><br>
+                            <button type="button" id="loginButton">Войти</button>
+                        </form>
+                </div>
+            </div>
+    <main>
+        <section id="banban">
+            <div class="banner">
+                <div class="ban">
+                    <h3>TERRARIA ВЕСЕННЯЯ РАСПРОДАЖА</h3>
+                    <h6>Погрузитесь в мир чудес и приключений  Terraria, где каждый блок может стать ключом к новому открытию!</h6>
+                    <p>Скидка 50% заканчивается через: <br>
+                        <div class="countdown" id="countdown"></div> 
+                    </p> 
+                    <button class="button">
+                        <a href="#">Купить</a>
+                    </button>
+                </div>
+                <div class="hover-image-scale">
+                <img src="image/content/glaw.png" alt="" class="hover-image-scale">
+                </div>
+            </div>
+        </section>
+        <button id="scrollDownButton"><img src="image/icon/bootom.png" alt=""></button>
+        <section id="aboabo">
+            <h2>О ИГРЕ</h2>
+            <div class="aboutUs">
+                <div class="cardscont">
+                    <div class="cards">
+                        <div class="card-inner">
+                            <div class="front">
+                              <img src="image/content/cards1.png" alt="">
+                              <p>Побеждай босов и мобов</p>
+                            </div>
+                            <div class="back">
+                                <p>Босы и мобы</p>
+                                <p>"Террария" предлагает широкий выбор уникальных боссов, каждый из которых имеет свои уникальные способности, атаки и тактики боя. Игра предлагает разнообразных мобов с различными характеристиками, атаками и поведением. Они могут быть обычными, редкими или уникальными по всему миру.</p>
+                            </div>
+                          </div>
+                    </div>
+                    <div class="cards">
+                        <div class="card-inner">
+                            <div class="front">
+                                <img src="image/content/cards2.png" alt="">
+                                <p>Иследуй мир</p>
+                            </div>
+                            <div class="back">
+                                <p>Иследование мира</p>
+                                <p>Исследование мира в игре "Террария" - это одно из основных и захватывающих занятий для игроков. Миры содержат разнообразные биомы, такие как леса, пустыни, джунгли, подземелья, ад и многие другие. Каждый биом имеет свои уникальные характеристики, врагов, ресурсы и атмосферу.</p>
+                            </div>
+                          </div>
+                    </div>
+                    <div class="cards">
+                        <div class="card-inner">
+                            <div class="front">
+                                <img src="image/content/cards3.png" alt="">
+                                <p>Строй различные постройки</p>
+                            </div>
+                            <div class="back">
+                                <p>Строительство</p>
+                                <p>Строительство в игре "Террария" - это неотъемлемая часть игрового процесса, позволяющая игрокам создавать уникальные и красивые сооружения. Что позволяет игрокам проявить свою креативность, но и имеет практическое применение, такое как создание защитных сооружений, ферм, магазинов и многого другого, что делает игровой мир более интересным и функциональным.</p>
+                            </div>
+                          </div>
+                    </div>  
+                </div>
+                <button class="buttonn">
+                    <a href="#">Купить</a>
+                </button>
+            </div>
+        </section>
+        <section id="prepre" class="carousel-container">
+            <h2>НИПЫ TERRARIA</h2>
+            <button id="prevBtn"><img src="image/icon/lewo.png" alt=""></button>
+            <div class="carousel">
+                <!-- Картинки -->
+                <img src="image/npc/Driada.png" alt="1" onclick="openModal('image/npc/Driada.png', 'Дриада', '#BBD70A')">
+                <img src="image/npc/Gid.png" alt="1" onclick="openModal('image/npc/Gid.png ', 'Гид', '#AE650E')">
+                <img src="image/npc/Golfist.png" alt="1" onclick="openModal('image/npc/Golfist.png', 'Гольфист', '#88957C')">
+                <img src="image/npc/Grib.png" alt="1" onclick="openModal('image/npc/Grib.png', 'Трюфель', '#9FA2E8')">
+                <img src="image/npc/Injiner.png" alt="1" onclick="openModal('image/npc/Injiner.png', 'Инжинер', '#8CB2BD')">
+                <img src="image/npc/Kiborg.png" alt="1" onclick="openModal('image/npc/Kiborg.png', 'Киборг', '#C0C0C0')">
+                <img src="image/npc/Krasitel.png" alt="1" onclick="openModal('image/npc/Krasitel.png', 'Красильщик', '#C57EFA')">
+                <img src="image/npc/Mag.png" alt="1" onclick="openModal('image/npc/Mag.png', 'Маг', '#C57EFA')">
+                <img src="image/npc/Malyr.png" alt="1" onclick="openModal('image/npc/Malyr.png', 'Маляр', '#ED4444')">
+                <img src="image/npc/Mechanik.png" alt="1" onclick="openModal('image/npc/Mechanik.png', 'Механик', '#FF940B')">
+                <img src="image/npc/Medsestra.png" alt="1" onclick="openModal('image/npc/Medsestra.png', 'Медсестра', '#F41E92')">
+                <img src="image/npc/Nalogosborshik.png" alt="1" onclick="openModal('image/npc/Nalogosborshik.png', 'Налогосборщик', '#9F9FB4')">
+                <img src="image/npc/Orujeynik.png" alt="1" onclick="openModal('image/npc/Orujeynik.png', 'Оружейник', '#5F7597')">
+                <img src="image/npc/Parikmacher.png" alt="1" onclick="openModal('image/npc/Parikmacher.png', 'Парикмахер', '#701C96')">
+                <img src="image/npc/Pirat.png" alt="1" onclick="openModal('image/npc/Pirat.png', 'Пират', '#A62B2B')">
+                <img src="image/npc/Podryvnik.png" alt="1" onclick="openModal('image/npc/Podryvnik.png', 'Подрывник', '#09417F')">
+                <img src="image/npc/Porthoy.png" alt="1" onclick="openModal('image/npc/Porthoy.png', 'Портной', '#89A5EB')">
+                <img src="image/npc/Princesa.png" alt="1" onclick="openModal('image/npc/Princesa.png', 'Принцесса', '#E6AFB1')">
+                <img src="image/npc/Ribak.png" alt="1" onclick="openModal('image/npc/Ribak.png', 'Рыбак', '#85957F')">
+                <img src="image/npc/Santa.png" alt="1" onclick="openModal('image/npc/Santa.png', 'Санта', '#4783B4')">
+                <img src="image/npc/Skelet.png" alt="1" onclick="openModal('image/npc/Skelet.png', 'Скелет', '#645E69')">
+                <img src="image/npc/Stikpanker.png" alt="1" onclick="openModal('image/npc/Stikpanker.png', 'Стимпанкер', '#437776')">
+                <img src="image/npc/Stranik.png" alt="1" onclick="openModal('image/npc/Stranik.png', 'Странствующий торговец', '#C8B3D4')">
+                <img src="image/npc/Torgash.png" alt="1" onclick="openModal('image/npc/Torgash.png', 'Торговец', '#EF845A')">
+                <img src="image/npc/Traktirshik.png" alt="1" onclick="openModal('image/npc/Traktirshik.png', 'Трактирщик', '#8D9FE9')">
+                <img src="image/npc/Tusowshica.png" alt="1" onclick="openModal('image/npc/Tusowshica.png', 'Тусовщица', '#F3C5D8')">
+                <img src="image/npc/Znahar.png" alt="1" onclick="openModal('image/npc/Znahar.png', 'Знахарь', '#A4D14F')">
+                <img src="image/npc/Zoologist.png" alt="1" onclick="openModal('image/npc/Zoologist.png', 'Зоолог', '#4AFEA6')">
+            </div>
+            <button id="nextBtn"><img src="image/icon/prawo.png" alt=""></button>
+        </section>
+        <div id="myModal" class="modal">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div class="modcont">
+                <img class="modal-content" id="img01">
+                <h4 id="modalTitle"></h4>
+            </div>
+        </div>
+        <section id="vanvan">
+            <h2>ПРЕИМУЩЕСТВА</h2>
+            <div class="advantages">
+                <div class="hover-image-scale">
+                    <img src="image/content/advantages.png" alt="" class="hover-image-scale">
+                </div>
+                <div class="tages">
+                    <div class="lewel">
+                        <img src="image/icon/lewel.png" alt="">
+                        <p>Свободный игровой процесс</p>
+                    </div>
+                    <div class="lewel">
+                        <img src="image/icon/random.png" alt="">
+                        <p>Случайно создаваемый мир</p>
+                    </div>
+                    <div class="lewel">
+                        <img src="image/icon/coins.png" alt="">
+                        <p>Бесплатные обновления</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="revrev">
+            <h2>ОТЗЫВЫ</h2>
+            <div class="reviews">
+                <div class="otziwi">
+                    <div class="revi">
+                        <div class="comm">
+                            <img src="image/chats/reviews1.jpeg" alt="">
+                            <div class="comcontener">
+                                <div class="sortirowka">
+                                    <p>GhostEagle</p>
+                                    <p>06.02.2024</p>
+                                    <p class="osnow">Главная изюминка террарии не в количестве предметов, не в разнообразии. Нет. Она в прогрессе.Нигде я не ощущал столь приятного роста, как в Террарии.</p>
+                                </div>
+                                <div class="likic">
+                                    <div class="like">
+                                        <p class="likeCount">5</p>
+                                        <button class="likeButton"><img src="image/chats/likee.png" alt=""></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comm">
+                            <img src="image/chats/reviews2.jpeg" alt="">
+                            <div class="comcontener">
+                                <div class="sortirowka">
+                                    <p>Aveyronn</p>
+                                    <p>06.02.2024</p>
+                                    <p class="osnow">Предметы - лишь результат, он разнообразен и приятен, но все удовольствие таится не в результате, а в процессе.</p>
+                                </div>
+                                <div class="likic">
+                                    <div class="like">
+                                        <p class="likeCount">5</p>
+                                        <button class="likeButton"><img src="image/chats/likee.png" alt=""></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ews">
+                        <div class="comm">
+                            <img src="image/chats/reviews3.jpeg" alt="">
+                            <div class="comcontener">
+                                <div class="sortirowka">
+                                    <p>Jabot</p>
+                                    <p>06.02.2024</p>
+                                    <p class="osnow">Я был обычным игроком в террарию. Но как то в один день мне показали что такое "Calamiti"</p>
+                                </div>
+                                <div class="likic">
+                                    <div class="like">
+                                        <p class="likeCount">5</p>
+                                        <button class="likeButton"><img src="image/chats/likee.png" alt=""></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comm">
+                            <img src="image/chats/reviews4.png" alt="">
+                            <div class="comcontener">
+                                <div class="sortirowka">
+                                    <p>Devel</p>
+                                    <p>06.02.2024</p>
+                                    <p class="osnow">спасибо</p>
+                                </div>
+                                <div class="likic">
+                                    <div class="like">
+                                        <p class="likeCount">5</p>
+                                        <button class="likeButton"><img src="image/chats/likee.png" alt=""></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="fedfed">
+            <h2>ОБРАТНАЯ СВЯЗЬ</h2>
+            <div class="feedback">
+                <div class="groupobr">
+                    <p>ЗАДАТЬ ВОПРОС</p>
+                    <form id="feedbackForm">
+                        <label for="username">Имя</label><br>
+                        <input type="text" id="username" name="username" maxlength="12" placeholder="Введите ваше имя" required>
+                        <div id="usernameError" class="error"></div><br>
+                        <label for="email">Email</label><br>
+                        <input type="email" id="email" name="email" maxlength="50" placeholder="Введите ваш email" required>
+                        <div id="emailError" class="error"></div><br>
+                        <label for="message">Сообщение</label><br>
+                        <textarea id="message" name="message" maxlength="255" placeholder="Введите сообщение максимальное количество символов 255" required></textarea>
+                        <div id="messageError" class="error"></div><br>
+                        <button type="button" id="submitButton">Отправить</button>
+                    </form>
+                    <div id="responseMessage"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="social">
+                <a href="https://web.telegram.org/k/" target="_blank"><img src="image/icon/telegram.png" alt=""></a>
+                <a href="https://vk.com/" target="_blank"><img src="image/icon/vk.png" alt=""></a>
+                <a href="https://www.youtube.com/" target="_blank"><img src="image/icon/youtube.png" alt=""></a>
+            </div>
+            <div class="connect">
+                <p>Телефон: 8 800 555 35 35</p>
+                <p>Email: fkffk@gmail.com</p>
+                <p>Адрес: красное</p>
+            </div>
+            <div class="contnaw">
+                    <ul class="meny">
+                        <li><a href="#banban">ГЛАВНАЯ</a></li>
+                        <li><a href="#aboabo">О ПРОДУКТЕ</a>
+                            <ul>
+                                <li><a href="#prepre">НИПы Terraria</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#vanvan">ПРЕИМУЩЕСТВА</a></li>
+                        <li><a href="#revrev">ОТЗЫВЫ</a></li>
+                        <li><a href="#fedfed">ОБРАТНАЯ СВЯЗЬ</a></li>
+                    </ul>
+                <p class="centr">©Terraria</p>
+            </div>
+        </div>
+    </footer>
+    
+
+    <script src="js/main.js"></script>
+</body>
+</html>
